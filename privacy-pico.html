@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EZ File Server for PICO: Privacy Policy</title>
+<meta name="description" content="Privacy policy of EZ File Server for PICO headsets. The app collects no personal data.">
+<link rel="icon" href="assets/icon_app_180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <span class="brand"><img src="assets/icon_app_180.png" alt="">EZ File Server</span>
+  </div>
+</nav>
+
+<main class="wrap legal">
+  <h1>Privacy Policy</h1>
+  <p class="updated">PICO version (com.ezfileserver.app) · Effective date: 26 December 2026 · Anwar Studio Official</p>
+
+  <div class="summary">
+    <p><strong>The short version.</strong> EZ File Server has no servers of its own. We do not collect, receive or store any of your data.</p>
+    <p>There is no analytics, no telemetry, no advertising and no account to create. When you start the file server, devices on <strong>your own local network</strong> can reach the folder you chose. Files go directly between your devices, never through us or any cloud service.</p>
+  </div>
+
+  <h2>1. Who we are</h2>
+  <p>EZ File Server ("the app") is developed and published by <strong>Anwar Studio Official</strong>. This policy covers the version of the app distributed through the PICO Store. Questions about it or about your privacy go to <a href="mailto:psopala93@gmail.com">psopala93@gmail.com</a>, and a real person reads them.</p>
+
+  <h2>2. What we collect</h2>
+  <p><strong>Nothing.</strong> The app works entirely on your devices. We run no backend and have no database. We receive no data from the app: not your files, not their names, not your IP address, not usage statistics, not crash reports and not an identifier of any kind. Because we process no personal data, we do not ask for consent to process it, and we share and sell nothing.</p>
+
+  <h2>3. What the app handles on your headset</h2>
+  <p>To work as a file server, the app uses the information below. All of it stays on your headset and on the devices you connect.</p>
+  <div class="table-scroll">
+  <table>
+    <tr><th>Information</th><th>Why it is used</th><th>Where it is and for how long</th></tr>
+    <tr><td>Your files in the shared folder</td><td>So that your other devices can list, download, upload, rename and delete them.</td><td>In the headset's storage. They are yours, and the app keeps no copy.</td></tr>
+    <tr><td>Settings: server type, port, shared folder, username and password</td><td>To run the server the way you set it and to check logins.</td><td>In memory only, until you close the app. They are not written to storage.</td></tr>
+    <tr><td>File name, size, speed and progress of transfers</td><td>To show transfers on the screen.</td><td>In memory only. The list is cleared at the latest when you stop the server or close the app.</td></tr>
+    <tr><td>Local network addresses of the headset and of connected devices</td><td>To show the address to connect to and to answer requests.</td><td>In memory only, while the server runs. The app keeps no access log.</td></tr>
+  </table>
+  </div>
+  <p>The only files the app creates are:</p>
+  <ul>
+    <li>files that your other devices upload to the folder you share;</li>
+    <li>a QR code image, if you save or share the code (see section 7);</li>
+    <li>a small hidden folder (<code>.qf_upload_tmp</code>) that the HTTP server creates inside the shared folder to assemble large uploads while they arrive.</li>
+  </ul>
+
+  <h2>4. Files on your device</h2>
+  <p>The app requests access to all files because that is what a file server does: it has to read the files your other devices download and save the files they upload. It reads, writes and deletes files only when a device you connected asks for it. It never scans your files for content, never indexes them and never sends them anywhere except to the device that requested them.</p>
+
+  <h2>5. How the file server works</h2>
+  <p>The app runs a file server on your headset (HTTP, WebDAV or FTP) so that your other devices can transfer files to and from it.</p>
+  <ul>
+    <li>The server runs only after you press <strong>Start Server</strong>. It stops when you press <strong>Stop Server</strong>, press <strong>Exit</strong> or close the app window.</li>
+    <li>It <strong>keeps running in the background</strong> when you switch to another app, go to the home screen or take the headset off, so that a transfer is not interrupted. The shared folder stays reachable during that time, until you stop the server.</li>
+    <li>It listens on the network your headset is connected to. Anyone on that network who knows the address can read, change and delete files in the shared folder unless you turn on <strong>Require authentication</strong>.</li>
+    <li>HTTP, WebDAV and FTP are <strong>not encrypted</strong>. That is a property of these protocols, not of the app. Use the server on a network you trust, such as your home Wi-Fi, and turn on a password if other people share that network.</li>
+    <li>The username and password you enter are used only by the server on your headset to check logins. They are never sent to us or to anyone else.</li>
+    <li>The app does not contact any internet service. It only answers connections from other devices.</li>
+  </ul>
+
+  <h2>6. Permissions, in plain terms</h2>
+  <div class="table-scroll">
+  <table>
+    <tr><th>Permission</th><th>What it is for</th></tr>
+    <tr><td><strong>All files access</strong></td><td>Sharing the folder you choose (by default the headset's main storage) with your other devices and saving the files they upload. This is the app's core function. You can refuse it or withdraw it at any time in the headset's settings. The app then cannot share files.</td></tr>
+    <tr><td><strong>Internet</strong></td><td>Required by Android to open the server's network port on your local network.</td></tr>
+    <tr><td><strong>Network state</strong></td><td>Lets the app see whether and how the headset is connected to a network. It gives no access to your data.</td></tr>
+    <tr><td><strong>Foreground service (data sync)</strong></td><td>Keeping the server you started reachable while another app is open or the headset sleeps. It ends when you stop the server or close the app.</td></tr>
+    <tr><td><strong>Wake lock</strong></td><td>Keeping the processor awake while a file is being transferred.</td></tr>
+  </table>
+  </div>
+
+  <h2>7. QR codes</h2>
+  <p>The QR code contains only the server's local address (for example <code>http://192.168.1.50:8080</code>). It never contains the username or password. If you press <strong>Save to Downloads</strong>, it is saved as an image in your headset's Download folder. If you press <strong>Share QR code</strong>, the image is saved in the Pictures folder and handed to the app you pick in the system share window; from then on that app's own privacy policy applies. Nothing is sent to us.</p>
+
+  <h2>8. Sensors and camera</h2>
+  <p>The app does not use the cameras, the microphone, the location, hand tracking data, eye tracking data, data about your surroundings or any other sensor. PICO OS shows the app as a 2D window and passes it only ordinary clicks and typing.</p>
+
+  <h2>9. Third parties</h2>
+  <p>The app contains no third party analytics, advertising or tracking software, and we pass no data to third parties.</p>
+
+  <h2>10. Children</h2>
+  <p>EZ File Server is a utility, is not directed at children, and collects no data from anyone, children included.</p>
+
+  <h2>11. The platform</h2>
+  <p>This version of EZ File Server is distributed through the PICO Store. PICO's own handling of your data is governed by the <a href="https://www.picoxr.com/global/legal/privacy-policy">PICO Privacy Policy</a> and is outside our control. We receive nothing from PICO beyond anonymous, aggregate store statistics.</p>
+
+  <h2>12. Your rights and data deletion</h2>
+  <p>You may have the right to access, correct, export or delete personal data, or to object to its use, under the law of your country. Since we hold no data about you, there is nothing for us to hand over or delete, but you can always write to us and we will answer. If you believe your rights were not respected, you can also complain to your data protection authority.</p>
+  <p>Everything on the headset is under your control. Closing the app clears your settings. Files in your shared storage, such as uploads, a saved QR code or the hidden <code>.qf_upload_tmp</code> folder, stay where they are after you uninstall the app, until you delete them.</p>
+
+  <h2>13. Changes to this policy</h2>
+  <p>If this policy changes, the new version is published on this page with a new date, and a material change will be noted in the app's release notes. Since we collect nothing, changes should be rare.</p>
+
+  <h2>14. Contact</h2>
+  <p>Anwar Studio Official<br><a href="mailto:psopala93@gmail.com">psopala93@gmail.com</a><br>Support: <a href="https://discord.gg/hf25pdr9BH">Discord</a></p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Anwar Studio Official. All rights reserved. EZ File Server is not affiliated with PICO.</span>
+    <span><a href="mailto:psopala93@gmail.com">psopala93@gmail.com</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
